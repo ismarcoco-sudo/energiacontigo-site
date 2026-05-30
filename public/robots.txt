@@ -1,0 +1,9 @@
+# *
+User-agent: *
+Allow: /
+
+# Host
+Host: https://energiacontigo.com
+
+# Sitemaps
+Sitemap: https://energiacontigo.com/sitemap.xml

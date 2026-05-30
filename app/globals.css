@@ -1,0 +1,27 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-marino: #042c53;
+  --color-teal: #1d9e75;
+  --color-ambar: #ef9f27;
+  --font-display: "Fraunces", Georgia, serif;
+  --font-body: "Mulish", system-ui, -apple-system, sans-serif;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  background-color: #faf7f2;
+  color: #042c53;
+  font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased;
+}
+
+.prose-eco p { line-height: 1.8; margin-bottom: 1.1rem; color: rgba(4,44,83,.85); }
+.prose-eco h2 { font-family: var(--font-display); font-size: 1.6rem; font-weight: 700; margin-top: 2.5rem; margin-bottom: 1rem; color: #042c53; }
+.prose-eco h3 { font-family: var(--font-display); font-size: 1.2rem; font-weight: 600; margin-top: 1.75rem; margin-bottom: .6rem; color: #042c53; }
+.prose-eco ul { margin: 1rem 0 1.5rem; padding-left: 0; list-style: none; }
+.prose-eco ul li { position: relative; padding-left: 1.6rem; margin-bottom: .6rem; line-height: 1.7; color: rgba(4,44,83,.85); }
+.prose-eco ul li::before { content: ""; position: absolute; left: 0; top: .55em; width: 8px; height: 8px; border-radius: 9999px; background: #1d9e75; }
