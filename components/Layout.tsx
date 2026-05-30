@@ -41,14 +41,28 @@ export function Header() {
 export function Footer() {
   return (
     <footer className="mt-24 border-t border-black/5 bg-marino text-white/80">
-      <div className="mx-auto grid max-w-6xl gap-10 px-5 py-14 md:grid-cols-3">
-        <div>
+      <div className="mx-auto grid max-w-6xl gap-10 px-5 py-14 md:grid-cols-4">
+        <div className="md:col-span-2">
           <span className="font-display text-xl font-bold text-white">
             Energía<span className="text-ambar">Contigo</span>
           </span>
-          <p className="mt-3 max-w-xs text-sm leading-relaxed text-white/60">
-            {SITE.tagline}. Te ayudamos a elegir bien y sin tecnicismos.
+          <p className="mt-3 max-w-md text-sm leading-relaxed text-white/60">
+            {SITE.tagline}. Te ayudamos a comprar directamente al fabricante, al
+            precio real, y a enviarlo a tu familia sin los sobreprecios de los
+            intermediarios.
           </p>
+          <div className="mt-5 space-y-1.5 text-sm">
+            <p>
+              <a href={`mailto:${SITE.email}`} className="text-white/70 transition hover:text-ambar">
+                {SITE.email}
+              </a>
+            </p>
+            <p>
+              <a href={SITE.whatsapp} target="_blank" rel="noopener" className="text-white/70 transition hover:text-ambar">
+                {SITE.telefono}
+              </a>
+            </p>
+          </div>
         </div>
         <div>
           <p className="mb-3 text-sm font-semibold text-white">Secciones</p>
@@ -70,22 +84,39 @@ export function Footer() {
                 Cómo enviar a tu familia
               </Link>
             </li>
-            <li>{SITE.email}</li>
+            <li>
+              <Link href="/guia/" className="transition hover:text-ambar">
+                Guía de compra
+              </Link>
+            </li>
           </ul>
         </div>
       </div>
+
+      <div className="border-t border-white/10">
+        <div className="mx-auto flex max-w-6xl flex-col items-center gap-3 px-5 py-6 text-center md:flex-row md:justify-between md:text-left">
+          <p className="text-sm text-white/60">
+            Un proyecto de{" "}
+            <span className="font-semibold text-white">{SITE.marca.nombre}</span>
+            <span className="text-white/40"> · {SITE.marca.lema}</span>
+          </p>
+          <p className="max-w-md text-xs text-white/40">{SITE.marca.descripcion}</p>
+        </div>
+      </div>
+
       <div className="border-t border-white/10">
         <div className="mx-auto max-w-6xl px-5 py-6 text-xs leading-relaxed text-white/50">
           <p>
-            EnergíaContigo participa en programas de afiliados de EcoFlow y Amazon.
-            Las compras realizadas a través de nuestros enlaces pueden generar una
-            comisión sin coste adicional para ti. Esto nos permite mantener el
-            contenido gratuito. Los precios mostrados son orientativos; el precio
-            final siempre es el que aparece en la tienda en el momento de la compra.
+            EnergíaContigo participa en programas de afiliados de EcoFlow y
+            Amazon. Las compras realizadas a través de nuestros enlaces pueden
+            generar una comisión sin coste adicional para ti: pagas exactamente
+            el mismo precio que pagarías comprando directamente al fabricante.
+            Eso es lo que nos permite mantener este contenido gratuito y sin
+            inflar precios.
           </p>
           <p className="mt-3">
-            © {new Date().getFullYear()} EnergíaContigo. EcoFlow es una marca
-            registrada de su titular. No somos la tienda oficial.
+            © {new Date().getFullYear()} EnergíaContigo · EmpatIA. EcoFlow es una
+            marca registrada de su titular. No somos la tienda oficial.
           </p>
         </div>
       </div>

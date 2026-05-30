@@ -4,9 +4,16 @@ export const SITE = {
   tagline: "Energía portátil para tu familia, estés donde estés",
   description:
     "Guía honesta para elegir y enviar generadores solares EcoFlow. Energía portátil para apagones y para acompañar a tu familia, sin tecnicismos ni promesas vacías.",
-  email: "hola@energiacontigo.com",
-  whatsapp: process.env.NEXT_PUBLIC_WHATSAPP || "https://wa.me/34600000000",
+  email: "ismar@empat-ia.net",
+  telefono: "+34 612 459 698",
+  whatsapp: process.env.NEXT_PUBLIC_WHATSAPP || "https://wa.me/34612459698",
   cubancargo: process.env.NEXT_PUBLIC_CUBANCARGO || "https://cubancargos.com",
+  marca: {
+    nombre: "EmpatIA",
+    lema: "Inteligencia con Alma",
+    descripcion:
+      "Un proyecto de EmpatIA, agencia de tecnología y marketing con propósito. Usamos la IA para amplificar lo humano, no para sustituirlo.",
+  },
 };
 
 export type Producto = {

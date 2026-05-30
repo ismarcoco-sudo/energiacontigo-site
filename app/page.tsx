@@ -154,6 +154,70 @@ export default function Home() {
         </div>
       </section>
 
+      <section className="bg-marino py-16">
+        <div className="mx-auto max-w-5xl px-5">
+          <div className="text-center">
+            <p className="mb-3 inline-block rounded-full bg-white/10 px-4 py-1.5 text-sm font-semibold text-ambar">
+              Sin intermediarios que inflan el precio
+            </p>
+            <h2 className="font-display text-3xl font-bold text-white">
+              Te ayudamos a comprar directo, al precio real
+            </h2>
+            <p className="mx-auto mt-4 max-w-2xl text-lg leading-relaxed text-white/70">
+              En el mercado cubano, un mismo EcoFlow puede costar el doble por culpa
+              de los intermediarios. Nosotros hacemos lo contrario: te mostramos
+              dónde comprarlo al precio del fabricante y cómo enviarlo tú mismo.
+            </p>
+          </div>
+          <div className="mt-10 grid gap-5 md:grid-cols-3">
+            <div className="rounded-2xl bg-white/5 p-6">
+              <span className="grid h-11 w-11 place-items-center rounded-xl bg-ambar font-display text-lg font-bold text-marino">
+                1
+              </span>
+              <h3 className="mt-4 font-display text-lg font-bold text-white">
+                Compras al precio del fabricante
+              </h3>
+              <p className="mt-2 text-sm leading-relaxed text-white/60">
+                Te llevamos directamente a EcoFlow o Amazon. Pagas el mismo
+                precio que pagarías sin nosotros. Cero sobrecoste.
+              </p>
+            </div>
+            <div className="rounded-2xl bg-white/5 p-6">
+              <span className="grid h-11 w-11 place-items-center rounded-xl bg-ambar font-display text-lg font-bold text-marino">
+                2
+              </span>
+              <h3 className="mt-4 font-display text-lg font-bold text-white">
+                Lo envías a tu familia tú mismo
+              </h3>
+              <p className="mt-2 text-sm leading-relaxed text-white/60">
+                Te explicamos cómo enviarlo con una agencia de confianza, con
+                aduana incluida. Sin comisiones ocultas de revendedores.
+              </p>
+            </div>
+            <div className="rounded-2xl bg-white/5 p-6">
+              <span className="grid h-11 w-11 place-items-center rounded-xl bg-ambar font-display text-lg font-bold text-marino">
+                3
+              </span>
+              <h3 className="mt-4 font-display text-lg font-bold text-white">
+                Nosotros vivimos de la transparencia
+              </h3>
+              <p className="mt-2 text-sm leading-relaxed text-white/60">
+                Si compras a través de nuestros enlaces, el fabricante nos da una
+                pequeña comisión. Tú no pagas nada extra. Así de simple.
+              </p>
+            </div>
+          </div>
+          <div className="mt-8 text-center">
+            <Link
+              href="/guia/enviar-a-familia/"
+              className="inline-flex items-center gap-2 rounded-xl bg-ambar px-6 py-3.5 font-semibold text-marino transition hover:bg-white"
+            >
+              Ver cómo enviar a tu familia <span aria-hidden>→</span>
+            </Link>
+          </div>
+        </div>
+      </section>
+
       <section className="mx-auto max-w-4xl px-5 py-16">
         <h2 className="font-display text-3xl font-bold text-marino">
           Preguntas frecuentes
